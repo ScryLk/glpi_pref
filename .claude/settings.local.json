@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php:*)",
+      "Bash(test:*)",
+      "Read(//c/Users/lucas.kepler/Documents/**)",
+      "Bash(ping:*)",
+      "Bash(powershell:*)",
+      "Bash(where composer)",
+      "Read(//c/xampp/php/**)",
+      "Bash(node:*)",
+      "Bash(npm --version)",
+      "Bash(npm install:*)",
+      "Bash(npm run build)",
+      "Bash(npm run build:prepare-bundles:*)",
+      "Bash(npm run:*)",
+      "Bash(where:*)",
+      "Bash(choco list:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
